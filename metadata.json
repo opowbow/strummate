@@ -1,0 +1,5 @@
+{
+  "name": "StrumMate",
+  "description": "An AI-powered songbook that generates lyrics and guitar chords for any song, featuring transposition and auto-scroll.",
+  "requestFramePermissions": []
+}
